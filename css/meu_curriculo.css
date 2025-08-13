@@ -1,0 +1,156 @@
+:root {
+    --cor_principal: #4a90e2;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+#pag {
+    max-width: 800px;
+    margin: 20px auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /*não mostra oq fica fora da caixa*/
+}
+
+#cabecalho {
+    background-color: var(--cor_principal);
+    color: white;
+    text-align: center;
+    padding: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    flex-direction: column;
+    gap: 10px 10px;
+
+}
+
+#foto_cabecalho {
+    width: 120px;
+    height: 120px;
+    background: white;
+    margin: 0px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    background-image: url(../images/minha_foto.jfif);
+    background-size: cover;
+    /* cobre toda a área */
+    background-position: center;
+    /* centraliza */
+    background-repeat: no-repeat;
+    /* não repete */
+    border-radius: 80px;
+    /* borda curvada*/
+}
+
+header p {
+    font-size: 18px;
+}
+
+
+main {
+    padding: 30px;
+}
+
+#sobre_mim {
+    margin-bottom: 30px;
+    /* distância na parte inferior do elemento até o próximo elemento.*/
+}
+
+/*section > h2 = h2 é filho da section.*/
+section>h2 {
+    color: var(--cor_principal);
+    padding: 10px;
+    font-size: 26px;
+
+    border-bottom: 2px solid var(--cor_principal);
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+}
+
+section p {
+    text-align: justify;
+}
+
+h3 {
+    color: var(--cor_principal);
+    font-size: 20px;
+    padding: 10px;
+}
+
+#texto_sobre{
+    font-size: 16px;
+}
+
+#conclusao_ads {
+    color: #666;
+    font-size: 14px;
+    font-style: italic;
+    margin-bottom: 5px;
+}
+
+#descricao_ads {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+#conclusao_full_stack {
+    color: #666;
+    font-size: 14px;
+    font-style: italic;
+    margin-bottom: 5px;
+    margin-bottom: 5px;
+}
+#descricao_full_stack{
+    font-size: 16px;
+    margin-bottom: 25px;
+    
+}
+#lista_habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.habilidades {
+    background-color: var(--cor_principal);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+#lista_cursos{
+    padding-left: 20px;
+}
+.cursos {
+    margin-bottom: 8px;
+}
+
+#lista_contatos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;            
+    list-style: none;
+    justify-content: center;
+}
+
